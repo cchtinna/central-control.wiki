@@ -6,4 +6,7 @@
 
 > Possible load-balancing strategy for the following example
 ![example](https://github.com/cchtinna/central-control/blob/master/wiki-fig/loadbalancing.png)
+> Goal: Split traffic to D2 over (B,C) and (F,G)
+> Possible solution: re-weighting links (F,G) to 15
+> Problem: it would also force the traffic of S3 to spread over both path.
 2. Compile the language into concrete forwarding DAGs.
