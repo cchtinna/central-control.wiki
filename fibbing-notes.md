@@ -9,4 +9,8 @@
 > Goal: Split traffic to D2 over (B,C) and (F,G)
 > Possible solution: re-weighting links (F,G) to 15
 > Problem: it would also force the traffic of S3 to spread over both path.
+
+**Expressiveness**: The goal should be to realize the user's requirements honestly.\
+Best effort is not satisfied.
+
 2. Compile the language into concrete forwarding DAGs.
