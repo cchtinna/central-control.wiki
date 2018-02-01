@@ -4,4 +4,7 @@
 ( (A ,*,B ,* ,D2 ) or (A ,* ,C ,* ,D2 ) ) ;
 (F ,G ,* ,D3 ) as backupof ( (F ,H) ) ) ; )`
 
+> Possible load-balancing strategy for the following example
+>
+
 2. Compile the language into concrete forwarding DAGs.
