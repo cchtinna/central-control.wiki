@@ -5,6 +5,6 @@
 (F ,G ,* ,D3 ) as backupof ( (F ,H) ) ) ; )`
 
 > Possible load-balancing strategy for the following example
->
+>[example](https://github.com/cchtinna/central-control/blob/master/wiki-fig/loadbalancing.png)
 
 2. Compile the language into concrete forwarding DAGs.
