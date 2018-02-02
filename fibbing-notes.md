@@ -20,3 +20,6 @@ Best effort is not satisfied.
 3. The **Topology Augmentation** stage computes an augmented topology that achieves these forwarding DAGs.
 4. Topology Optimization
 5. Inject fake information into the network & Monitoring(*how and what to monitor?*).
+## The Topology Augmentation Problem
+- Fake nodes scoping: locally-scoped lies vs. globally-scoped lies
+- Fake edges: an arbitrary mapping between fake edges and forwarding next-hops.
