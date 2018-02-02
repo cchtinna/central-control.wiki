@@ -17,3 +17,6 @@
 Best effort is not satisfied.
 
 2. Compile the language into concrete forwarding DAGs.
+3. The **Topology Augmentation** stage computes an augmented topology that achieves these forwarding DAGs.
+4. Topology Optimization
+5. Inject fake information into the network & Monitoring(*how and what to monitor?*).
