@@ -27,4 +27,6 @@ Best effort is not satisfied.
 
 
 + How to guarantee any DAG can be implemented by Fibbing? (i.e., full Fibbing expressivity)
+> We say that a topology is **Fibbing compliant** if for every destination d, the cost of the shortest path from every router (including the ones announcing d) to d exceeds 2.
+
 + 
